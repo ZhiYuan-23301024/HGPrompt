@@ -738,7 +738,7 @@ if __name__ == '__main__':
     ap.add_argument('--num-layers', type=int, default=2)
     ap.add_argument('--lr', type=float, default=1)
     ap.add_argument('--run', type=int, default=1)
-    ap.add_argument('--device',type=int,default=1)
+    ap.add_argument('--device',type=int,default=0)
     ap.add_argument('--dropout', type=float, default=0.5)
     ap.add_argument('--weight-decay', type=float, default=1e-6)
     ap.add_argument('--slope', type=float, default=0.05)
